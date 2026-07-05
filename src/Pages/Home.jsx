@@ -5,12 +5,11 @@
  
 const Home = () => {
   return (
-    
-    <section className= "bg-black   gap-4 text-amber-50 px-6 flex justify-between">
-      <div className=" flex flex-col h-full gap-4 relative px-0 md:px-6 lg:px-12 xl:px-24 2xl:px-48 md:flex-wrap">
+  
+    <section className= "bg-black gap-4 h-screen text-amber-50 px-6 flex justify-between">
         <div className="name mt-30 text-4xl md:text-5xl">
           <h1 className=" bg-gradient-to-r from-red-400 via-violet-400 to-green-300 text-transparent bg-clip-text">Hi, I'M Abbas Sharif</h1>
-        </div>
+         
 
         <div className="role text-2xl md:text-3xl">
           <p className="bg-gradient-to-r from-red-400 via-violet-400 to-green-300 text-transparent bg-clip-text">
@@ -43,7 +42,8 @@ const Home = () => {
  
       </div>
        
-       <div className=" mt-30 px-20 rounded-full ">
+       <div className=" mt-30 px-20 rounded-full flex  md:flex-wrap
+       ">
         <img src={Profiler} className="w-100 h-100 rounded-full hover:scale-105 flex md:flex-wrap" />
        </div>
  

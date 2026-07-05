@@ -2,7 +2,7 @@
  
  const Footer = () => {
    return (
-      <section className='px-5 py-5 mt-3'>
+      <section className='  mt-3'>
         <div className='flex justify-between items-center mx-10 text-gray-400'>
           <h1>@copy</h1>
           <p>@Protfolio</p>
