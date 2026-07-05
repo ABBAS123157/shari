@@ -14,7 +14,7 @@ const Navbar = () => {
       <div className="flex justify-between items-center w-full">
         {/* heading */}
 
-        <div className="font-bold animate-pulse px-15">
+        <div className="font-bold animate-pulse px-4">
           <h1 className="flex gap-2 text-4xl  backdrop-blur-lg bg-gradient-to-r from-red-400 via-green-300 to-violet-400 text-transparent bg-clip-text">
             Prot<span className="text-blue-500 text-4xl">Folio</span>
           </h1>

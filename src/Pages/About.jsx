@@ -3,7 +3,7 @@ import React from "react";
 const About = () => {
   return (
     <section className="bg-black   text-white flex justify-center items-center  ">
-      <div className="container mx-auto px-30 py-8 relative">
+      <div className="container mx-auto px-5 py-8 relative">
         <div className="head mt-5">
           <h1 className=" text-4xl md:text-5xl backdrop-blur-lg bg-gradient-to-r from-green-200 via-red-300 to-violet-400 text-transparent bg-clip-text">About Me </h1>
 
