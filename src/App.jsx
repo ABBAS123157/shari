@@ -1,34 +1,25 @@
-  
-  import {Routes, Route} from "react-router-dom";
-   
-  
-  import Navbar from "./Components/Navbar";
+import Navbar from './assets/Components/Navbar'
+import Hero from './assets/Components/Hero'
+import About from './assets/Components/About'
+import Skills from './assets/Components/Skills'
+import Projects from './assets/Components/Projects'
+import Contact from './assets/Components/Contact'
+import Footer from './assets/Components/Footer'
 
-  import Footer from "./Components/Footer";
+const App = () => {
+  return (
+    <div className="app">
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Contact />
+      </main>
+      <Footer />
+    </div>
+  )
+}
 
-
-  import Home from "./Pages/Home";
-  import About from "./Pages/About";
-  import Content from "./Pages/Content";
-  import Projects from "./Pages/Projects";
- const App = () => {
-   return (
-     <>
-      
-     <Navbar />
-      <Routes>
- 
-        <Route path="/" element={<Home />} /> 
-        <Route path="/about" element={<About />} />
-        <Route path="/content" element={<Content />} />
-        <Route path="/projects" element={<Projects />} />
-
-      </Routes>
-
-     <Footer />
-     </>
-   )
- }
- 
- export default App
- 
+export default App
